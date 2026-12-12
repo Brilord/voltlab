@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Vercel local settings
+.vercel/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output and caches
+dist/
+build/
+.next/
+.cache/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
